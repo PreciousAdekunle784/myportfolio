@@ -52,144 +52,12 @@
     <div id="cursor-glow"></div>
     <!-- CANVAS PARTICLES -->
     <canvas id="particle-canvas"></canvas>
-    <!-- INTAKE MODAL -->
-    <div id="intake-overlay" class="intake-overlay" role="dialog" aria-modal="true">
-        <div class="intake-modal">
-            <button class="intake-close" id="intake-close" aria-label="Close">&times;</button>
-            <div class="intake-progress-track">
-                <div class="intake-progress-fill" id="intake-progress"></div>
-            </div>
-            <div class="intake-steps">
-                <!-- EMAIL STEP -->
-                <div class="intake-step active" data-step="email">
-                    <p class="intake-eyebrow">Before We Begin</p>
-                    <h3 class="intake-question">Where should I send your personalised strategy?</h3>
-                    <p class="intake-sub">Enter your details. I'll follow up with custom insights based on your answers,
-                        even if we don't connect on a call today.</p>
-                    <div class="intake-fields">
-                        <div class="intake-field-group">
-                            <label class="intake-field-label" for="lead-name">Your First Name</label>
-                            <input type="text" id="lead-name" class="intake-text-input" placeholder="e.g. Sarah"
-                                autocomplete="given-name">
-                        </div>
-                        <div class="intake-field-group">
-                            <label class="intake-field-label" for="lead-email">Your Best Email Address</label>
-                            <input type="email" id="lead-email" class="intake-text-input"
-                                placeholder="e.g. sarah@yoursite.com" autocomplete="email">
-                        </div>
-                    </div>
-                    <p class="intake-privacy">100% private. No spam. Unsubscribe anytime.</p>
-                    <button class="intake-next" data-next="1">Let's Do This →</button>
-                </div>
-                <!-- STEP 1 -->
-                <div class="intake-step" data-step="1">
-                    <p class="intake-eyebrow">Question 1 of 4</p>
-                    <h3 class="intake-question">What best describes your business?</h3>
-                    <p class="intake-sub">I tailor my strategy to your exact business model. Choose the one that fits
-                        you best.</p>
-                    <div class="intake-options">
-                        <label class="intake-option"><input type="radio" name="q1"
-                                value="Coach"><span>Coach</span></label>
-                        <label class="intake-option"><input type="radio" name="q1"
-                                value="Consultant"><span>Consultant</span></label>
-                        <label class="intake-option"><input type="radio" name="q1" value="Course Creator"><span>Course
-                                Creator</span></label>
-                        <label class="intake-option"><input type="radio" name="q1" value="Agency Owner"><span>Agency
-                                Owner</span></label>
-                        <label class="intake-option"><input type="radio" name="q1"
-                                value="E-commerce Brand"><span>E-commerce Brand</span></label>
-                        <label class="intake-option"><input type="radio" name="q1" value="Other"><span>Something
-                                Else</span></label>
-                    </div>
-                    <div class="intake-nav"><button class="intake-back" data-back="email">← Back</button><button
-                            class="intake-next" data-next="2">Next →</button></div>
-                </div>
-                <!-- STEP 2 -->
-                <div class="intake-step" data-step="2">
-                    <p class="intake-eyebrow">Question 2 of 4</p>
-                    <h3 class="intake-question">What's your biggest marketing headache right now?</h3>
-                    <p class="intake-sub">Be honest. This helps me pinpoint exactly where you're leaking revenue.</p>
-                    <div class="intake-options">
-                        <label class="intake-option"><input type="radio" name="q2"
-                                value="Traffic isn't converting"><span>Traffic hits my page but nobody
-                                buys</span></label>
-                        <label class="intake-option"><input type="radio" name="q2"
-                                value="Weak email engagement"><span>My emails get ignored or go to spam</span></label>
-                        <label class="intake-option"><input type="radio" name="q2"
-                                value="No funnel or broken funnel"><span>I have no funnel or it's leaking
-                                badly</span></label>
-                        <label class="intake-option"><input type="radio" name="q2"
-                                value="Can't write persuasive copy"><span>I can't write copy that actually
-                                sells</span></label>
-                        <label class="intake-option"><input type="radio" name="q2"
-                                value="Ads aren't bringing customers"><span>My ads get clicks but not enough
-                                customers</span></label>
-                        <label class="intake-option"><input type="radio" name="q2"
-                                value="Everything feels broken"><span>Honestly, everything needs fixing</span></label>
-                    </div>
-                    <div class="intake-nav"><button class="intake-back" data-back="1">← Back</button><button
-                            class="intake-next" data-next="3">Next →</button></div>
-                </div>
-                <!-- STEP 3 -->
-                <div class="intake-step" data-step="3">
-                    <p class="intake-eyebrow">Question 3 of 4</p>
-                    <h3 class="intake-question">What's your current monthly revenue?</h3>
-                    <p class="intake-sub">No judgment. This tells me the right starting point for your funnel strategy.
-                    </p>
-                    <div class="intake-options">
-                        <label class="intake-option"><input type="radio" name="q3" value="Pre-revenue"><span>Pre-revenue
-                                (just starting)</span></label>
-                        <label class="intake-option"><input type="radio" name="q3" value="$1K–$5K/mo"><span>$1K to $5K
-                                per month</span></label>
-                        <label class="intake-option"><input type="radio" name="q3" value="$5K–$20K/mo"><span>$5K to $20K
-                                per month</span></label>
-                        <label class="intake-option"><input type="radio" name="q3" value="$20K–$50K/mo"><span>$20K to
-                                $50K per month</span></label>
-                        <label class="intake-option"><input type="radio" name="q3" value="$50K+/mo"><span>$50K+ per
-                                month</span></label>
-                    </div>
-                    <div class="intake-nav"><button class="intake-back" data-back="2">← Back</button><button
-                            class="intake-next" data-next="4">Next →</button></div>
-                </div>
-                <!-- STEP 4 -->
-                <div class="intake-step" data-step="4">
-                    <p class="intake-eyebrow">Question 4 of 4</p>
-                    <h3 class="intake-question">How urgently do you need this solved?</h3>
-                    <p class="intake-sub">This helps me understand your timeline so we can hit the ground running.</p>
-                    <div class="intake-options">
-                        <label class="intake-option"><input type="radio" name="q4" value="ASAP"><span>As soon as
-                                possible</span></label>
-                        <label class="intake-option"><input type="radio" name="q4" value="Within 30 days"><span>Within
-                                the next 30 days</span></label>
-                        <label class="intake-option"><input type="radio" name="q4" value="1–3 months"><span>Sometime in
-                                the next 1 to 3 months</span></label>
-                        <label class="intake-option"><input type="radio" name="q4" value="Just exploring"><span>Just
-                                exploring my options</span></label>
-                    </div>
-                    <div class="intake-nav"><button class="intake-back" data-back="3">← Back</button><button
-                            class="intake-next" data-next="done">See My Results →</button></div>
-                </div>
-                <!-- DONE -->
-                <div class="intake-step" data-step="done">
-                    <h3 class="intake-question" id="done-heading">Perfect. I know exactly how to help you.</h3>
-                    <p class="intake-sub">Based on your answers, I already have a game plan in mind. Book your free
-                        30-minute strategy call and I'll show you exactly where you're losing revenue and how to stop
-                        the bleed.</p>
-                    <p class="intake-guarantee"><strong>The Guarantee:</strong> No hard sell. No pressure. Just pure,
-                        actionable revenue strategy.</p>
-                    <a href="https://calendly.com/preciousadekunle784" target="_blank"
-                        class="cta-button main-cta intake-calendly">Book My Free Strategy Call →</a>
-                </div>
-            </div>
-        </div>
-    </div>
     <!-- NAV -->
     <nav class="glass-nav">
         <div class="logo">Precious<span class="dot">.</span></div>
         <div class="nav-links">
             <a href="#about">About</a>
             <a href="#services">Services</a>
-            <a href="#advertising">Paid Ads</a>
             <a href="#analytics">Results</a>
             <a href="#portfolio">Work</a>
             <a href="https://calendly.com/preciousadekunle784" target="_blank"
@@ -291,306 +159,49 @@
         <div class="centered-header reveal">
             <div class="roadmap-pill">What I Do</div>
             <h2>The Revenue System</h2>
-            <p>Four precision-engineered services that work together to scale your income 24/7.</p>
+            <p>Five precision-engineered services that work together to bring in customers and scale your income 24/7. Pick one to see how it works.</p>
         </div>
         <div class="cards-grid">
-            <div class="service-card reveal tilt-card">
+            <a href="services/sales-landing-pages.html" class="service-card reveal tilt-card">
                 <div class="card-number">01</div>
                 <h3>Sales Landing Pages</h3>
                 <p>Long-form sales letters and VSL scripts. I craft the hooks, the story, and the offer stack to move
                     leads from skepticism to "Where do I pay?"</p>
-                <div class="card-tag">High Conversion</div>
-            </div>
-            <div class="service-card reveal tilt-card" style="transition-delay:100ms">
+                <div class="card-foot"><span class="card-tag">High Conversion</span><span class="card-link">Explore
+                        <span aria-hidden="true">→</span></span></div>
+            </a>
+            <a href="services/sales-funnel-strategy.html" class="service-card reveal tilt-card" style="transition-delay:100ms">
                 <div class="card-number">02</div>
                 <h3>Sales Funnel Strategy</h3>
                 <p>The complete roadmap. I map out the customer journey from Lead Magnet → Tripwire → Core Offer →
                     Upsell, designed to maximize Order Value.</p>
-                <div class="card-tag">Full Ecosystem</div>
-            </div>
-            <div class="service-card reveal tilt-card" style="transition-delay:200ms">
+                <div class="card-foot"><span class="card-tag">Full Ecosystem</span><span class="card-link">Explore
+                        <span aria-hidden="true">→</span></span></div>
+            </a>
+            <a href="services/email-copywriting.html" class="service-card reveal tilt-card" style="transition-delay:200ms">
                 <div class="card-number">03</div>
                 <h3>Email Copywriting</h3>
                 <p>I write high-engagement <strong>Welcome Sequences</strong>, <strong>Soap Opera Sequences</strong>,
                     and <strong>Promotional Blasts</strong> that get opened and clicked.</p>
-                <div class="card-tag">Bond &amp; Sell</div>
-            </div>
-            <div class="service-card reveal tilt-card" style="transition-delay:300ms">
+                <div class="card-foot"><span class="card-tag">Bond &amp; Sell</span><span class="card-link">Explore
+                        <span aria-hidden="true">→</span></span></div>
+            </a>
+            <a href="services/email-automation.html" class="service-card reveal tilt-card">
                 <div class="card-number">04</div>
                 <h3>Email Automation</h3>
                 <p>I set up <strong>triggers, tags, and workflows</strong> in ActiveCampaign or GoHighLevel so your
                     business runs while you sleep.</p>
-                <div class="card-tag">Backend Tech</div>
-            </div>
-        </div>
-    </section>
-    <!-- PAID ADVERTISING & MEDIA BUYING -->
-    <section id="advertising" class="ads-section" aria-labelledby="ads-heading">
-        <div class="centered-header reveal">
-            <div class="roadmap-pill">Paid Advertising &amp; Media Buying</div>
-            <h2 id="ads-heading" class="ads-heading">Your Next Customers Are Already Online. <span
-                    class="gradient-text">Let's Put Your Business in Front of Them.</span></h2>
-            <p class="ads-lede">I plan and manage paid advertising campaigns that put your offers in front of people who
-                are most likely to buy. From audience research and campaign strategy to ad creation, optimization, and
-                performance tracking, every decision is tied to business growth.</p>
-        </div>
-
-        <div class="ads-intro">
-            <div class="ads-positioning reveal">
-                <span class="step-tag">Paid Advertising &amp; Media Buying Specialist</span>
-                <p class="ads-statement">I help businesses reach the right audience, generate qualified leads, acquire
-                    customers, and increase sales through strategic paid advertising campaigns.</p>
-                <p class="ads-note">Ads are only one part of the system. The offer, the landing page, the follow-up
-                    emails and the tracking all decide whether a click becomes a customer, so I plan campaigns with the
-                    whole funnel in view.</p>
-
-                <h3 class="ads-platforms-title">Platforms I advertise on</h3>
-                <ul class="platform-grid" role="list">
-                    <li class="platform-tile" style="--brand:#25F4EE">
-                        <span class="platform-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" />
-                                <path d="M14 3c.6 2.6 2.4 4.4 5 5" />
-                            </svg>
-                        </span>
-                        <span class="platform-text"><strong>TikTok Ads</strong><small>Short-form video</small></span>
-                    </li>
-                    <li class="platform-tile" style="--brand:#4285F4">
-                        <span class="platform-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M20 12a8 8 0 1 1-2.34-5.66" />
-                                <path d="M20 12h-7.5" />
-                            </svg>
-                        </span>
-                        <span class="platform-text"><strong>Google Ads</strong><small>Search &amp; display</small></span>
-                    </li>
-                    <li class="platform-tile" style="--brand:#1877F2">
-                        <span class="platform-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M14.5 21v-8h3l.5-3.5h-3.5V7.6c0-1 .4-1.8 1.9-1.8h1.7V2.8a21 21 0 0 0-2.5-.2c-2.6 0-4.4 1.6-4.4 4.5v2.4H8.5V13h2.7v8" />
-                            </svg>
-                        </span>
-                        <span class="platform-text"><strong>Facebook Ads</strong><small>Feed, lead &amp; retargeting</small></span>
-                    </li>
-                    <li class="platform-tile" style="--brand:#E1306C">
-                        <span class="platform-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-                                <circle cx="12" cy="12" r="4" />
-                                <circle cx="17" cy="7" r=".6" fill="currentColor" />
-                            </svg>
-                        </span>
-                        <span class="platform-text"><strong>Instagram Ads</strong><small>Via Meta Ads Manager</small></span>
-                    </li>
-                </ul>
-            </div>
-
-            <figure class="ads-dashboard reveal" style="transition-delay:150ms"
-                aria-label="Illustrative campaign performance dashboard using sample figures">
-                <div class="dash-chrome">
-                    <span class="dash-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                    <span class="dash-title">Campaign Overview</span>
-                    <span class="dash-sample">Sample data</span>
-                </div>
-                <div class="dash-body">
-                    <div class="dash-toolbar">
-                        <span class="dash-live"><span class="badge-dot"></span> Conversion tracking active</span>
-                        <span class="dash-range">Last 30 days</span>
-                    </div>
-                    <dl class="dash-kpis">
-                        <div class="dash-kpi"><dt>Impressions</dt><dd>248,600</dd></div>
-                        <div class="dash-kpi"><dt>Clicks</dt><dd>6,215</dd></div>
-                        <div class="dash-kpi"><dt>CTR</dt><dd>2.50%</dd></div>
-                        <div class="dash-kpi"><dt>Conversions</dt><dd>312</dd></div>
-                        <div class="dash-kpi dash-kpi-accent"><dt>Cost / Result</dt><dd>$15.00</dd></div>
-                    </dl>
-                    <div class="dash-chart">
-                        <div class="dash-chart-head">
-                            <span>Conversions by day</span>
-                            <span class="dash-legend"><i></i> Conversions</span>
-                        </div>
-                        <svg viewBox="0 0 320 110" preserveAspectRatio="none" aria-hidden="true">
-                            <defs>
-                                <linearGradient id="dashArea" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="#00FFA3" stop-opacity=".22" />
-                                    <stop offset="100%" stop-color="#00FFA3" stop-opacity="0" />
-                                </linearGradient>
-                            </defs>
-                            <g class="dash-grid">
-                                <line x1="0" y1="27" x2="320" y2="27" />
-                                <line x1="0" y1="55" x2="320" y2="55" />
-                                <line x1="0" y1="83" x2="320" y2="83" />
-                            </g>
-                            <path class="dash-area"
-                                d="M0 92 L27 88 L53 90 L80 80 L107 82 L133 70 L160 72 L187 60 L213 63 L240 48 L267 52 L293 38 L320 30 L320 110 L0 110 Z"
-                                fill="url(#dashArea)" />
-                            <path class="dash-line" pathLength="1"
-                                d="M0 92 L27 88 L53 90 L80 80 L107 82 L133 70 L160 72 L187 60 L213 63 L240 48 L267 52 L293 38 L320 30"
-                                fill="none" stroke="#00FFA3" stroke-width="2" vector-effect="non-scaling-stroke"
-                                stroke-linejoin="round" stroke-linecap="round" />
-                        </svg>
-                    </div>
-                    <div class="dash-split">
-                        <div class="dash-split-head"><span>Spend by platform</span></div>
-                        <div class="split-row"><span class="split-label">Meta</span><span class="split-track"><span
-                                    class="split-fill" style="--w:46%"></span></span><span class="split-val">46%</span>
-                        </div>
-                        <div class="split-row"><span class="split-label">Google</span><span class="split-track"><span
-                                    class="split-fill" style="--w:31%"></span></span><span class="split-val">31%</span>
-                        </div>
-                        <div class="split-row"><span class="split-label">TikTok</span><span class="split-track"><span
-                                    class="split-fill" style="--w:23%"></span></span><span class="split-val">23%</span>
-                        </div>
-                    </div>
-                </div>
-                <figcaption class="dash-caption">Illustration only. The figures are sample numbers that show what I
-                    track and report on. They are not results from a client campaign.</figcaption>
-            </figure>
-        </div>
-
-        <div class="ads-cards">
-            <article class="service-card ad-card reveal" style="--brand:#25F4EE">
-                <div class="card-number">01</div>
-                <div class="ad-card-head">
-                    <span class="ad-card-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" />
-                            <path d="M14 3c.6 2.6 2.4 4.4 5 5" />
-                        </svg>
-                    </span>
-                    <span class="card-tag">Short-Form Video</span>
-                </div>
-                <h3>TikTok Advertising</h3>
-                <ul class="ad-list">
-                    <li>Campaign strategy and setup</li>
-                    <li>Audience research and targeting</li>
-                    <li>Creative and UGC ad strategy</li>
-                    <li>Campaign optimization</li>
-                    <li>Conversion tracking</li>
-                </ul>
-            </article>
-            <article class="service-card ad-card reveal" style="--brand:#4285F4;transition-delay:100ms">
-                <div class="card-number">02</div>
-                <div class="ad-card-head">
-                    <span class="ad-card-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M20 12a8 8 0 1 1-2.34-5.66" />
-                            <path d="M20 12h-7.5" />
-                        </svg>
-                    </span>
-                    <span class="card-tag">Search Intent</span>
-                </div>
-                <h3>Google Advertising</h3>
-                <ul class="ad-list">
-                    <li>Google Search Ads</li>
-                    <li>Display advertising</li>
-                    <li>Keyword research</li>
-                    <li>Search intent targeting</li>
-                    <li>Conversion tracking and optimization</li>
-                </ul>
-            </article>
-            <article class="service-card ad-card reveal" style="--brand:#1877F2;transition-delay:200ms">
-                <div class="card-number">03</div>
-                <div class="ad-card-head">
-                    <span class="ad-card-icon ad-card-icon-pair" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M14.5 21v-8h3l.5-3.5h-3.5V7.6c0-1 .4-1.8 1.9-1.8h1.7V2.8a21 21 0 0 0-2.5-.2c-2.6 0-4.4 1.6-4.4 4.5v2.4H8.5V13h2.7v8" />
-                        </svg>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-                            <circle cx="12" cy="12" r="4" />
-                            <circle cx="17" cy="7" r=".6" fill="currentColor" />
-                        </svg>
-                    </span>
-                    <span class="card-tag">Meta Ads</span>
-                </div>
-                <h3>Facebook &amp; Instagram Advertising</h3>
-                <ul class="ad-list">
-                    <li>Meta Ads campaign setup</li>
-                    <li>Audience research</li>
-                    <li>Lead generation campaigns</li>
-                    <li>Sales and conversion campaigns</li>
-                    <li>Retargeting strategy</li>
-                    <li>Campaign optimization</li>
-                </ul>
-            </article>
-            <article class="service-card ad-card reveal" style="--brand:#00FFA3;transition-delay:300ms">
-                <div class="card-number">04</div>
-                <div class="ad-card-head">
-                    <span class="ad-card-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 20V10" />
-                            <path d="M10 20V4" />
-                            <path d="M16 20v-7" />
-                            <path d="M22 20H2" />
-                            <circle cx="16" cy="9" r="2" />
-                        </svg>
-                    </span>
-                    <span class="card-tag">Budget &amp; Performance</span>
-                </div>
-                <h3>Media Buying &amp; Campaign Management</h3>
-                <ul class="ad-list">
-                    <li>Advertising budget planning</li>
-                    <li>Campaign structure</li>
-                    <li>Ad performance monitoring</li>
-                    <li>A/B testing strategy</li>
-                    <li>Cost-per-lead optimization</li>
-                    <li>Reporting and insights</li>
-                </ul>
-            </article>
-        </div>
-    </section>
-    <!-- AD PROCESS + CTA -->
-    <section id="ad-process" class="ad-process-section" aria-labelledby="ad-process-heading">
-        <div class="centered-header reveal">
-            <div class="roadmap-pill">The Campaign Process</div>
-            <h2 id="ad-process-heading">How I Turn Ad Spend Into Business Opportunities</h2>
-            <p>Four stages, run in a loop. Every campaign starts with the business, not the ad platform.</p>
-        </div>
-        <ol class="ad-steps">
-            <li class="ad-step reveal">
-                <span class="ad-step-node" aria-hidden="true">01</span>
-                <span class="step-tag">Stage 01</span>
-                <h3>Research</h3>
-                <p>Understand the business, audience, offer, and competition.</p>
-            </li>
-            <li class="ad-step reveal" style="transition-delay:100ms">
-                <span class="ad-step-node" aria-hidden="true">02</span>
-                <span class="step-tag">Stage 02</span>
-                <h3>Strategy</h3>
-                <p>Develop the campaign structure, targeting, and advertising approach.</p>
-            </li>
-            <li class="ad-step reveal" style="transition-delay:200ms">
-                <span class="ad-step-node" aria-hidden="true">03</span>
-                <span class="step-tag">Stage 03</span>
-                <h3>Launch</h3>
-                <p>Set up campaigns, creatives, tracking, and conversion events.</p>
-            </li>
-            <li class="ad-step reveal" style="transition-delay:300ms">
-                <span class="ad-step-node" aria-hidden="true">04</span>
-                <span class="step-tag">Stage 04</span>
-                <h3>Optimize</h3>
-                <p>Monitor results, test different approaches, and improve campaign performance.</p>
-            </li>
-        </ol>
-
-        <div class="ad-cta reveal">
-            <div class="ad-cta-text">
-                <h2>Ready to Get More From Your Advertising Budget?</h2>
-                <p>Let's discuss your business, your target audience, and how paid advertising can help you acquire
-                    more customers.</p>
-            </div>
-            <a href="https://calendly.com/preciousadekunle784" target="_blank" rel="noopener"
-                class="cta-button main-cta magnetic-btn">Let's Discuss Your Campaign</a>
+                <div class="card-foot"><span class="card-tag">Backend Tech</span><span class="card-link">Explore
+                        <span aria-hidden="true">→</span></span></div>
+            </a>
+            <a href="services/paid-advertising.html" class="service-card reveal tilt-card" style="transition-delay:100ms">
+                <div class="card-number">05</div>
+                <h3>Paid Advertising &amp; Media Buying</h3>
+                <p><strong>TikTok, Google, Facebook and Instagram</strong> ad campaigns that put your offer in front
+                    of the people most likely to buy, planned around leads and sales.</p>
+                <div class="card-foot"><span class="card-tag">Customer Acquisition</span><span class="card-link">Explore
+                        <span aria-hidden="true">→</span></span></div>
+            </a>
         </div>
     </section>
     <!-- ANALYTICS -->
